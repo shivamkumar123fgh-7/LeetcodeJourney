@@ -259,6 +259,7 @@ This repo represents my LeetCode Journey
 | ------- |
 | [0200-number-of-islands](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0200-number-of-islands) |
 | [1267-count-servers-that-communicate](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1267-count-servers-that-communicate) |
+| [2076-process-restricted-friend-requests](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/2076-process-restricted-friend-requests) |
 ## Matrix
 |  |
 | ------- |
@@ -351,4 +352,8 @@ This repo represents my LeetCode Journey
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3934-smallest-unique-subarray) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
