@@ -43,6 +43,7 @@ This repo represents my LeetCode Journey
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0733-flood-fill](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0733-flood-fill) |
+| [1260-shift-2d-grid](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1260-shift-2d-grid) |
 | [1267-count-servers-that-communicate](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1267-count-servers-that-communicate) |
 | [1331-rank-transform-of-an-array](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1331-rank-transform-of-an-array) |
 | [1352-product-of-the-last-k-numbers](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1352-product-of-the-last-k-numbers) |
@@ -205,6 +206,7 @@ This repo represents my LeetCode Journey
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0067-add-binary) |
+| [1260-shift-2d-grid](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1260-shift-2d-grid) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3360-stone-removal-game) |
@@ -270,6 +272,7 @@ This repo represents my LeetCode Journey
 | ------- |
 | [0200-number-of-islands](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0733-flood-fill) |
+| [1260-shift-2d-grid](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1260-shift-2d-grid) |
 | [1267-count-servers-that-communicate](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1267-count-servers-that-communicate) |
 | [3665-twisted-mirror-path-count](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3665-twisted-mirror-path-count) |
 ## Counting
