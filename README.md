@@ -14,6 +14,7 @@ This repo represents my LeetCode Journey
 | [0070-climbing-stairs](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0070-climbing-stairs) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [1201-ugly-number-iii](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -127,6 +128,7 @@ This repo represents my LeetCode Journey
 | [0033-search-in-rotated-sorted-array](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0069-sqrtx) |
+| [1201-ugly-number-iii](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1201-ugly-number-iii) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3934-smallest-unique-subarray](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3934-smallest-unique-subarray) |
 ## Hash Table
@@ -338,16 +340,19 @@ This repo represents my LeetCode Journey
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1201-ugly-number-iii) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Euclidean Algorithm
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1201-ugly-number-iii) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Greatest Common Divisor
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1201-ugly-number-iii) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Rolling Hash
 |  |
@@ -365,4 +370,16 @@ This repo represents my LeetCode Journey
 |  |
 | ------- |
 | [2076-process-restricted-friend-requests](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/2076-process-restricted-friend-requests) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
