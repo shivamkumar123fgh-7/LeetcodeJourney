@@ -107,6 +107,7 @@ This repo represents my LeetCode Journey
 | [3331-find-subtree-sizes-after-changes](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3884-first-matching-character-from-both-ends](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3884-first-matching-character-from-both-ends) |
+| [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## String Matching
 |  |
 | ------- |
@@ -243,6 +244,7 @@ This repo represents my LeetCode Journey
 | [1882-process-tasks-using-servers](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1882-process-tasks-using-servers) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Linked List
 |  |
 | ------- |
@@ -375,6 +377,7 @@ This repo represents my LeetCode Journey
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/2076-process-restricted-friend-requests) |
+| [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Combinatorics
 |  |
 | ------- |
@@ -395,4 +398,8 @@ This repo represents my LeetCode Journey
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Shortest Path
+|  |
+| ------- |
+| [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 <!---LeetCode Topics End-->
