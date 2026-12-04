@@ -85,6 +85,7 @@ This repo represents my LeetCode Journey
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0088-merge-sorted-array](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0088-merge-sorted-array) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
+| [3884-first-matching-character-from-both-ends](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3884-first-matching-character-from-both-ends) |
 ## String
 |  |
 | ------- |
@@ -105,6 +106,7 @@ This repo represents my LeetCode Journey
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3884-first-matching-character-from-both-ends](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3884-first-matching-character-from-both-ends) |
 ## String Matching
 |  |
 | ------- |
