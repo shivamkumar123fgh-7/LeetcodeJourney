@@ -69,6 +69,7 @@ This repo represents my LeetCode Journey
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
+| [3619-count-islands-with-total-value-divisible-by-k](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3665-twisted-mirror-path-count](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3693-climbing-stairs-ii) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -197,6 +198,7 @@ This repo represents my LeetCode Journey
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1267-count-servers-that-communicate) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3619-count-islands-with-total-value-divisible-by-k](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Binary Indexed Tree
 |  |
@@ -267,6 +269,7 @@ This repo represents my LeetCode Journey
 | [0733-flood-fill](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0733-flood-fill) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1267-count-servers-that-communicate) |
+| [3619-count-islands-with-total-value-divisible-by-k](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Binary Tree
 |  |
 | ------- |
@@ -277,6 +280,7 @@ This repo represents my LeetCode Journey
 | [0200-number-of-islands](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0200-number-of-islands) |
 | [1267-count-servers-that-communicate](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1267-count-servers-that-communicate) |
 | [2076-process-restricted-friend-requests](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/2076-process-restricted-friend-requests) |
+| [3619-count-islands-with-total-value-divisible-by-k](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Matrix
 |  |
 | ------- |
@@ -284,6 +288,7 @@ This repo represents my LeetCode Journey
 | [0733-flood-fill](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0733-flood-fill) |
 | [1260-shift-2d-grid](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1260-shift-2d-grid) |
 | [1267-count-servers-that-communicate](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1267-count-servers-that-communicate) |
+| [3619-count-islands-with-total-value-divisible-by-k](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3665-twisted-mirror-path-count](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3665-twisted-mirror-path-count) |
 ## Counting
 |  |
