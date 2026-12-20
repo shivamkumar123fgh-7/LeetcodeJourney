@@ -87,6 +87,7 @@ This repo represents my LeetCode Journey
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3882-minimum-xor-path-in-a-grid](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3934-smallest-unique-subarray](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3934-smallest-unique-subarray) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -208,6 +209,7 @@ This repo represents my LeetCode Journey
 | ------- |
 | [0067-add-binary](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0067-add-binary) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3882-minimum-xor-path-in-a-grid](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Tree
 |  |
 | ------- |
@@ -268,6 +270,7 @@ This repo represents my LeetCode Journey
 | [3665-twisted-mirror-path-count](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3693-climbing-stairs-ii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3882-minimum-xor-path-in-a-grid](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Memoization
 |  |
@@ -325,6 +328,7 @@ This repo represents my LeetCode Journey
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3665-twisted-mirror-path-count](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3665-twisted-mirror-path-count) |
+| [3882-minimum-xor-path-in-a-grid](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Counting
 |  |
 | ------- |
