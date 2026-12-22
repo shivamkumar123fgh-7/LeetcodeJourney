@@ -45,6 +45,7 @@ This repo represents my LeetCode Journey
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0733-flood-fill](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0733-flood-fill) |
+| [1254-number-of-closed-islands](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1254-number-of-closed-islands) |
 | [1260-shift-2d-grid](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1260-shift-2d-grid) |
 | [1267-count-servers-that-communicate](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1267-count-servers-that-communicate) |
 | [1331-rank-transform-of-an-array](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1331-rank-transform-of-an-array) |
@@ -226,6 +227,7 @@ This repo represents my LeetCode Journey
 | [0200-number-of-islands](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0733-flood-fill) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1254-number-of-closed-islands](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1267-count-servers-that-communicate) |
 | [1992-find-all-groups-of-farmland](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/2097-valid-arrangement-of-pairs) |
@@ -306,6 +308,7 @@ This repo represents my LeetCode Journey
 | [0200-number-of-islands](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0733-flood-fill) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1254-number-of-closed-islands](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1267-count-servers-that-communicate) |
 | [1992-find-all-groups-of-farmland](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1992-find-all-groups-of-farmland) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -317,6 +320,7 @@ This repo represents my LeetCode Journey
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0200-number-of-islands) |
+| [1254-number-of-closed-islands](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1267-count-servers-that-communicate) |
 | [2076-process-restricted-friend-requests](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/2076-process-restricted-friend-requests) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -325,6 +329,7 @@ This repo represents my LeetCode Journey
 | ------- |
 | [0200-number-of-islands](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0733-flood-fill) |
+| [1254-number-of-closed-islands](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1254-number-of-closed-islands) |
 | [1260-shift-2d-grid](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1260-shift-2d-grid) |
 | [1267-count-servers-that-communicate](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1267-count-servers-that-communicate) |
 | [1992-find-all-groups-of-farmland](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1992-find-all-groups-of-farmland) |
