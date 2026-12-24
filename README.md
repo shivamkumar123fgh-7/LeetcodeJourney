@@ -113,6 +113,7 @@ This repo represents my LeetCode Journey
 | [0006-zigzag-conversion](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0006-zigzag-conversion) |
 | [0008-string-to-integer-atoi](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0008-string-to-integer-atoi) |
 | [0010-regular-expression-matching](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0010-regular-expression-matching) |
+| [0022-generate-parentheses](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0058-length-of-last-word](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0067-add-binary) |
@@ -267,6 +268,7 @@ This repo represents my LeetCode Journey
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0005-longest-palindromic-substring) |
 | [0010-regular-expression-matching](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0010-regular-expression-matching) |
+| [0022-generate-parentheses](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0022-generate-parentheses) |
 | [0070-climbing-stairs](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0070-climbing-stairs) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -394,6 +396,7 @@ This repo represents my LeetCode Journey
 ## Bracket Sequences
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0022-generate-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Enumeration
@@ -490,4 +493,8 @@ This repo represents my LeetCode Journey
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0319-bulb-switcher) |
+## Backtracking
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
