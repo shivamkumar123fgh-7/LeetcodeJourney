@@ -15,6 +15,7 @@ This repo represents my LeetCode Journey
 | [0319-bulb-switcher](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0672-bulb-switcher-ii](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0672-bulb-switcher-ii) |
 | [1201-ugly-number-iii](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -216,6 +217,7 @@ This repo represents my LeetCode Journey
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0067-add-binary) |
+| [0672-bulb-switcher-ii](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0672-bulb-switcher-ii) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Tree
@@ -229,6 +231,7 @@ This repo represents my LeetCode Journey
 | ------- |
 | [0100-same-tree](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0100-same-tree) |
 | [0200-number-of-islands](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0200-number-of-islands) |
+| [0672-bulb-switcher-ii](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0733-flood-fill) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1254-number-of-closed-islands) |
@@ -312,6 +315,7 @@ This repo represents my LeetCode Journey
 | ------- |
 | [0100-same-tree](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0100-same-tree) |
 | [0200-number-of-islands](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0200-number-of-islands) |
+| [0672-bulb-switcher-ii](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0733-flood-fill) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1254-number-of-closed-islands) |
