@@ -37,6 +37,7 @@ This repo represents my LeetCode Journey
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0011-container-with-most-water) |
+| [0018-4sum](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0018-4sum) |
 | [0027-remove-element](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0035-search-insert-position) |
@@ -100,6 +101,7 @@ This repo represents my LeetCode Journey
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0011-container-with-most-water) |
+| [0018-4sum](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0018-4sum) |
 | [0027-remove-element](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0088-merge-sorted-array](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0088-merge-sorted-array) |
@@ -196,6 +198,7 @@ This repo represents my LeetCode Journey
 ## Sorting
 |  |
 | ------- |
+| [0018-4sum](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0018-4sum) |
 | [0088-merge-sorted-array](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0088-merge-sorted-array) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1331-rank-transform-of-an-array](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1331-rank-transform-of-an-array) |
