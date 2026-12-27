@@ -32,6 +32,7 @@ This repo represents my LeetCode Journey
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3870-count-commas-in-range](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3870-count-commas-in-range) |
+| [3894-traffic-signal-color](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
@@ -138,6 +139,7 @@ This repo represents my LeetCode Journey
 | [3561-resulting-string-after-adjacent-removals](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3884-first-matching-character-from-both-ends](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3894-traffic-signal-color) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3983-subsequence-after-one-replacement) |
 ## String Matching
@@ -269,6 +271,7 @@ This repo represents my LeetCode Journey
 | [3360-stone-removal-game](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3894-traffic-signal-color) |
 ## Newton's Method
 |  |
 | ------- |
