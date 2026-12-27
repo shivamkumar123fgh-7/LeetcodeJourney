@@ -311,6 +311,7 @@ This repo represents my LeetCode Journey
 ## Linked List
 |  |
 | ------- |
+| [0024-swap-nodes-in-pairs](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0024-swap-nodes-in-pairs) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0083-remove-duplicates-from-sorted-list) |
 ## Manacher
 |  |
@@ -320,6 +321,7 @@ This repo represents my LeetCode Journey
 |  |
 | ------- |
 | [0010-regular-expression-matching](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0010-regular-expression-matching) |
+| [0024-swap-nodes-in-pairs](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0024-swap-nodes-in-pairs) |
 ## Breadth-First Search
 |  |
 | ------- |
