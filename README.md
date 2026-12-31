@@ -8,6 +8,7 @@ This repo represents my LeetCode Journey
 | ------- |
 | [0007-reverse-integer](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0009-palindrome-number) |
+| [0043-multiply-strings](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0043-multiply-strings) |
 | [0066-plus-one](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0069-sqrtx) |
@@ -126,6 +127,7 @@ This repo represents my LeetCode Journey
 | [0010-regular-expression-matching](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0010-regular-expression-matching) |
 | [0022-generate-parentheses](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0043-multiply-strings](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0043-multiply-strings) |
 | [0058-length-of-last-word](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0067-add-binary) |
 | [1021-remove-outermost-parentheses](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1021-remove-outermost-parentheses) |
@@ -273,6 +275,7 @@ This repo represents my LeetCode Journey
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0067-add-binary) |
 | [1260-shift-2d-grid](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1260-shift-2d-grid) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
