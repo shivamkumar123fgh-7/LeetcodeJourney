@@ -175,6 +175,7 @@ This repo represents my LeetCode Journey
 | [0033-search-in-rotated-sorted-array](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0069-sqrtx) |
+| [0278-first-bad-version](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1201-ugly-number-iii) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3934-smallest-unique-subarray](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3934-smallest-unique-subarray) |
@@ -537,4 +538,8 @@ This repo represents my LeetCode Journey
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
