@@ -90,6 +90,7 @@ This repo represents my LeetCode Journey
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
+| [3644-maximum-k-to-sort-a-permutation](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3665-twisted-mirror-path-count](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3693-climbing-stairs-ii) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3718-smallest-missing-multiple-of-k) |
@@ -239,6 +240,7 @@ This repo represents my LeetCode Journey
 | [0067-add-binary](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0067-add-binary) |
 | [0672-bulb-switcher-ii](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0672-bulb-switcher-ii) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+| [3644-maximum-k-to-sort-a-permutation](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Tree
