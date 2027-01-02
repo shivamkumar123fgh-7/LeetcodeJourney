@@ -133,6 +133,7 @@ This repo represents my LeetCode Journey
 | [0067-add-binary](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0067-add-binary) |
 | [1021-remove-outermost-parentheses](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1796-second-largest-digit-in-a-string](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -186,6 +187,7 @@ This repo represents my LeetCode Journey
 | [0003-longest-substring-without-repeating-characters](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0003-longest-substring-without-repeating-characters) |
 | [1331-rank-transform-of-an-array](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1331-rank-transform-of-an-array) |
 | [1357-apply-discount-every-n-orders](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1357-apply-discount-every-n-orders) |
+| [1796-second-largest-digit-in-a-string](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/2295-replace-elements-in-an-array) |
