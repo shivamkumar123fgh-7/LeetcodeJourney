@@ -235,6 +235,7 @@ This repo represents my LeetCode Journey
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0004-median-of-two-sorted-arrays) |
+| [0023-merge-k-sorted-lists](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0023-merge-k-sorted-lists) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Bit Manipulation
 |  |
@@ -322,6 +323,7 @@ This repo represents my LeetCode Journey
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0023-merge-k-sorted-lists) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/1882-process-tasks-using-servers) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -330,6 +332,7 @@ This repo represents my LeetCode Journey
 ## Linked List
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0023-merge-k-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0024-swap-nodes-in-pairs) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0083-remove-duplicates-from-sorted-list) |
 ## Manacher
@@ -546,4 +549,12 @@ This repo represents my LeetCode Journey
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0278-first-bad-version) |
+## Merge Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0023-merge-k-sorted-lists) |
+## Tournament Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/shivamkumar123fgh-7/LeetcodeJourney/tree/master/0023-merge-k-sorted-lists) |
 <!---LeetCode Topics End-->
